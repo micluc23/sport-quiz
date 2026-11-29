@@ -1,0 +1,1436 @@
+{
+  "date": "2026-11-29",
+  "sourceBlobs": {
+    "main": "8859b2329e289e4bbb911e80c1a35c1e2cdd905c",
+    "draft": "6e1c424b5228bdbf776b9da45f59dc843af3c664"
+  },
+  "counts": {
+    "main": 2351,
+    "draft": 1878,
+    "union": 2566,
+    "conflicts": [],
+    "within": [],
+    "structuralIssues": []
+  },
+  "reviewed": [
+    {
+      "id": "SPORT-0010",
+      "decision": "remove",
+      "reason": "Klucz 3 prawidłowy, ale liczba trzy jest w treści; region Polska nie jest specyficzny.",
+      "source": "https://fiba.basketball/documents/official-basketball-rules/current.pdf",
+      "original": {
+        "id": "SPORT-0010",
+        "region": "Polska",
+        "sport": "Koszykówka",
+        "difficulty": "Łatwy",
+        "question": "Ile punktów daje celny rzut zza linii trzech punktów?",
+        "answers": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctIndex": 2,
+        "status": "zweryfikowano_zrodlo_2026-11-19"
+      },
+      "stats": {
+        "id": "SPORT-0010",
+        "n": 1,
+        "correct": 1,
+        "seconds": "10.0"
+      }
+    },
+    {
+      "id": "SPORT-0682",
+      "decision": "remove",
+      "reason": "Zabrze w nazwie klubu; odpowiedź jawna.",
+      "original": {
+        "id": "SPORT-0682",
+        "region": "Polska",
+        "sport": "Piłka nożna",
+        "difficulty": "Łatwy",
+        "question": "W jakim mieście gra Górnik Zabrze?",
+        "answers": [
+          "Tychy",
+          "Opole",
+          "Zabrze",
+          "Gliwice"
+        ],
+        "correctIndex": 2,
+        "status": "do_weryfikacji"
+      },
+      "stats": {
+        "id": "SPORT-0682",
+        "n": 1,
+        "correct": 1,
+        "seconds": "10.0"
+      }
+    },
+    {
+      "id": "SPORT-N20261123-12-002",
+      "decision": "remove",
+      "reason": "Kielce w nazwie areny; odpowiedź jawna.",
+      "original": {
+        "id": "SPORT-N20261123-12-002",
+        "region": "Polska",
+        "sport": "Piłka nożna",
+        "difficulty": "Łatwy",
+        "question": "W jakim mieście znajduje się Arena Kielce, otwarta w 2006 roku?",
+        "answers": [
+          "Kielce",
+          "Radom",
+          "Lublin",
+          "Tychy"
+        ],
+        "correctIndex": 0,
+        "status": "zweryfikowano_zrodlo_2026-11-23",
+        "source": "https://ekstraklasa.org/aktualnosci/rewolucja-na-miare-nowoczesnej-europy-20-lat-rozwoju-infrastruktury-pilkarskiej-w-polsce/"
+      },
+      "stats": {
+        "id": "SPORT-N20261123-12-002",
+        "n": 1,
+        "correct": 1,
+        "seconds": "19.0"
+      }
+    },
+    {
+      "id": "GS-N20261121-0056-011",
+      "decision": "revise",
+      "reason": "Klucz prawidłowy; dystraktory kobiet niepasujące do męskiej konkurencji; trudność raczej Trudny, kategoria Ogólne.",
+      "source": "https://www.muzeumsportu.waw.pl/images/pdf/medaleolimpijskie.pdf",
+      "proposal": {
+        "question": "Który z wymienionych polskich szermierzy zdobył srebro w drużynowym florecie mężczyzn w Atlancie w 1996 roku?",
+        "answers": [
+          "Adam Krzesiński",
+          "Jerzy Pawłowski",
+          "Witold Woyda",
+          "Egon Franke"
+        ],
+        "correctIndex": 0,
+        "difficulty": "Trudny",
+        "sport": "Ogólne"
+      },
+      "proposalNeedsReview": true,
+      "original": {
+        "id": "GS-N20261121-0056-011",
+        "region": "Polska",
+        "sport": "Szermierka",
+        "difficulty": "Łatwy",
+        "question": "Który z wymienionych szermierzy był członkiem srebrnej drużyny florecistów w Atlancie 1996?",
+        "answers": [
+          "Adam Krzesiński",
+          "Jerzy Pawłowski",
+          "Sylwia Gruchała",
+          "Aleksandra Jarecka"
+        ],
+        "correctIndex": 0,
+        "status": "zweryfikowano_zrodlo_2026-11-21",
+        "source": "https://www.olimpijski.pl/Media/files/edukacja/materialy/90lat_PKOl.pdf"
+      },
+      "stats": {
+        "id": "GS-N20261121-0056-011",
+        "n": 1,
+        "correct": 0,
+        "seconds": "17.0"
+      }
+    },
+    {
+      "id": "GS-EK-20261123-04-002",
+      "decision": "revise",
+      "reason": "Pogoń poprawna jako jedyna z opcji, ale Lwów w odpowiedzi zdradza klucz; inne kluby lwowskie też grały w lidze.",
+      "source": "https://en.wikipedia.org/wiki/1927_Ekstraklasa",
+      "proposal": {
+        "question": "Który z wymienionych klubów zajął czwarte miejsce w pierwszym sezonie polskiej ligi piłkarskiej w 1927 roku?",
+        "difficulty": "Trudny"
+      },
+      "original": {
+        "id": "GS-EK-20261123-04-002",
+        "region": "Polska",
+        "sport": "Piłka nożna",
+        "difficulty": "Łatwy",
+        "question": "Który klub ze Lwowa występował w polskiej lidze przed II wojną światową?",
+        "answers": [
+          "Pogoń Lwów",
+          "Śmigły Wilno",
+          "Warta Poznań",
+          "Garbarnia Kraków"
+        ],
+        "correctIndex": 0,
+        "status": "zweryfikowano_zrodlo_2026-11-23",
+        "source": "https://ekstraklasa.org/100-lecie/historia/"
+      },
+      "stats": {
+        "id": "GS-EK-20261123-04-002",
+        "n": 2,
+        "correct": 1,
+        "seconds": "18.0"
+      }
+    },
+    {
+      "id": "SPORT-0176",
+      "decision": "retain",
+      "reason": "MVP MŚ 2014 prawidłowy; doprecyzować siatkówkę mężczyzn.",
+      "source": "https://sport.tvp.pl/16938423/wlazly-odchodzi-w-glorii-mvp-mistrzostw",
+      "proposal": {
+        "question": "Który polski siatkarz został wybrany MVP mistrzostw świata mężczyzn w 2014 roku?"
+      },
+      "original": {
+        "id": "SPORT-0176",
+        "region": "Polska",
+        "sport": "Siatkówka",
+        "difficulty": "Ekspert",
+        "question": "Który polski siatkarz został wybrany MVP mistrzostw świata 2014?",
+        "answers": [
+          "Mariusz Wlazły",
+          "Michał Winiarski",
+          "Karol Kłos",
+          "Paweł Zagumny"
+        ],
+        "correctIndex": 0,
+        "status": "do_weryfikacji"
+      },
+      "stats": {
+        "id": "SPORT-0176",
+        "n": 1,
+        "correct": 1,
+        "seconds": "4.0"
+      }
+    },
+    {
+      "id": "SPORT-0703",
+      "decision": "remove",
+      "reason": "Duplikat znaczeniowy SPORT-0176",
+      "source": "https://sport.tvp.pl/16938423/wlazly-odchodzi-w-glorii-mvp-mistrzostw",
+      "original": {
+        "id": "SPORT-0703",
+        "region": "Polska",
+        "sport": "Siatkówka",
+        "difficulty": "Ekspert",
+        "question": "Kto został MVP MŚ siatkarzy w 2014 roku?",
+        "answers": [
+          "Paweł Zagumny",
+          "Mariusz Wlazły",
+          "Michał Kubiak",
+          "Bartosz Kurek"
+        ],
+        "correctIndex": 1,
+        "status": "do_weryfikacji"
+      },
+      "stats": {
+        "id": "SPORT-0703",
+        "n": 1,
+        "correct": 1,
+        "seconds": "5.0"
+      }
+    }
+  ],
+  "removeIds": [
+    "SPORT-0010",
+    "SPORT-0682",
+    "SPORT-N20261123-12-002",
+    "SPORT-0703"
+  ],
+  "roundStats": [
+    {
+      "id": "SPORT-EK-20261124-R18-008",
+      "n": 3,
+      "correct": 3,
+      "seconds": "5.7"
+    },
+    {
+      "id": "GS-EK-20261123-04-002",
+      "n": 2,
+      "correct": 1,
+      "seconds": "18.0"
+    },
+    {
+      "id": "GS-EK-20261123-04-010",
+      "n": 2,
+      "correct": 0,
+      "seconds": "4.5"
+    },
+    {
+      "id": "GS-PL-20261120-2300-001",
+      "n": 2,
+      "correct": 1,
+      "seconds": "14.0"
+    },
+    {
+      "id": "GS-PL-20261120-2300-005",
+      "n": 2,
+      "correct": 2,
+      "seconds": "6.5"
+    },
+    {
+      "id": "GS-PL-20261120-2300-017",
+      "n": 2,
+      "correct": 0,
+      "seconds": "6.0"
+    },
+    {
+      "id": "SPORT-0007",
+      "n": 2,
+      "correct": 2,
+      "seconds": "4.5"
+    },
+    {
+      "id": "SPORT-0008",
+      "n": 2,
+      "correct": 2,
+      "seconds": "5.0"
+    },
+    {
+      "id": "SPORT-0028",
+      "n": 2,
+      "correct": 2,
+      "seconds": "5.5"
+    },
+    {
+      "id": "SPORT-0029",
+      "n": 2,
+      "correct": 2,
+      "seconds": "3.5"
+    },
+    {
+      "id": "SPORT-0030",
+      "n": 2,
+      "correct": 2,
+      "seconds": "4.0"
+    },
+    {
+      "id": "SPORT-0032",
+      "n": 2,
+      "correct": 2,
+      "seconds": "4.5"
+    },
+    {
+      "id": "SPORT-0096",
+      "n": 2,
+      "correct": 2,
+      "seconds": "3.5"
+    },
+    {
+      "id": "SPORT-0191",
+      "n": 2,
+      "correct": 0,
+      "seconds": "4.5"
+    },
+    {
+      "id": "SPORT-0275",
+      "n": 2,
+      "correct": 2,
+      "seconds": "4.0"
+    },
+    {
+      "id": "SPORT-0296",
+      "n": 2,
+      "correct": 2,
+      "seconds": "5.0"
+    },
+    {
+      "id": "SPORT-0401",
+      "n": 2,
+      "correct": 2,
+      "seconds": "3.0"
+    },
+    {
+      "id": "SPORT-0402",
+      "n": 2,
+      "correct": 2,
+      "seconds": "3.0"
+    },
+    {
+      "id": "SPORT-0407",
+      "n": 2,
+      "correct": 1,
+      "seconds": "3.0"
+    },
+    {
+      "id": "SPORT-0408",
+      "n": 2,
+      "correct": 2,
+      "seconds": "5.5"
+    },
+    {
+      "id": "SPORT-0442",
+      "n": 2,
+      "correct": 1,
+      "seconds": "7.0"
+    },
+    {
+      "id": "SPORT-0462",
+      "n": 2,
+      "correct": 2,
+      "seconds": "4.5"
+    },
+    {
+      "id": "SPORT-0530",
+      "n": 2,
+      "correct": 1,
+      "seconds": "4.5"
+    },
+    {
+      "id": "SPORT-0652",
+      "n": 2,
+      "correct": 2,
+      "seconds": "3.0"
+    },
+    {
+      "id": "SPORT-0720",
+      "n": 2,
+      "correct": 1,
+      "seconds": "11.0"
+    },
+    {
+      "id": "SPORT-0721",
+      "n": 2,
+      "correct": 1,
+      "seconds": "5.0"
+    },
+    {
+      "id": "SPORT-0730",
+      "n": 2,
+      "correct": 2,
+      "seconds": "2.5"
+    },
+    {
+      "id": "SPORT-0732",
+      "n": 2,
+      "correct": 2,
+      "seconds": "2.5"
+    },
+    {
+      "id": "SPORT-10077",
+      "n": 2,
+      "correct": 2,
+      "seconds": "3.5"
+    },
+    {
+      "id": "SPORT-EK-20261123-R12-004",
+      "n": 2,
+      "correct": 2,
+      "seconds": "3.5"
+    },
+    {
+      "id": "SPORT-EK-20261123-R14-012",
+      "n": 2,
+      "correct": 2,
+      "seconds": "7.0"
+    },
+    {
+      "id": "SPORT-EK-20261123-R14-013",
+      "n": 2,
+      "correct": 2,
+      "seconds": "2.5"
+    },
+    {
+      "id": "SPORT-EK-20261123-R9-019",
+      "n": 2,
+      "correct": 2,
+      "seconds": "5.0"
+    },
+    {
+      "id": "SPORT-EK-20261124-R16-016",
+      "n": 2,
+      "correct": 1,
+      "seconds": "14.0"
+    },
+    {
+      "id": "SPORT-N20261119-079",
+      "n": 2,
+      "correct": 1,
+      "seconds": "5.5"
+    },
+    {
+      "id": "SPORT-N20261119-TUROW-001",
+      "n": 2,
+      "correct": 0,
+      "seconds": "15.0"
+    },
+    {
+      "id": "SPORT-N20261123-11-003",
+      "n": 2,
+      "correct": 0,
+      "seconds": "6.0"
+    },
+    {
+      "id": "SPORT-N20261123-13-009",
+      "n": 2,
+      "correct": 2,
+      "seconds": "4.0"
+    },
+    {
+      "id": "SPORT-N20261123B-007",
+      "n": 2,
+      "correct": 0,
+      "seconds": "3.5"
+    },
+    {
+      "id": "GS-20261120-BAL-003",
+      "n": 1,
+      "correct": 0,
+      "seconds": "8.0"
+    },
+    {
+      "id": "GS-EK-20261123-01-001",
+      "n": 1,
+      "correct": 0,
+      "seconds": "5.0"
+    },
+    {
+      "id": "GS-EK-20261123-02-003",
+      "n": 1,
+      "correct": 0,
+      "seconds": "7.0"
+    },
+    {
+      "id": "GS-EK-20261123-02-005",
+      "n": 1,
+      "correct": 1,
+      "seconds": "7.0"
+    },
+    {
+      "id": "GS-EK-20261123-04-004",
+      "n": 1,
+      "correct": 1,
+      "seconds": "4.0"
+    },
+    {
+      "id": "GS-EK-20261123-04-020",
+      "n": 1,
+      "correct": 1,
+      "seconds": "2.0"
+    },
+    {
+      "id": "GS-N20261120-22-001",
+      "n": 1,
+      "correct": 0,
+      "seconds": "7.0"
+    },
+    {
+      "id": "GS-N20261121-0000-017",
+      "n": 1,
+      "correct": 1,
+      "seconds": "8.0"
+    },
+    {
+      "id": "GS-N20261121-0056-011",
+      "n": 1,
+      "correct": 0,
+      "seconds": "17.0"
+    },
+    {
+      "id": "GS-N20261121-0404-002",
+      "n": 1,
+      "correct": 0,
+      "seconds": "6.0"
+    },
+    {
+      "id": "GS-N20261121-0404-004",
+      "n": 1,
+      "correct": 1,
+      "seconds": "19.0"
+    },
+    {
+      "id": "GS-N20261121-0404-005",
+      "n": 1,
+      "correct": 1,
+      "seconds": "5.0"
+    },
+    {
+      "id": "GS-N20261121-0404-007",
+      "n": 1,
+      "correct": 1,
+      "seconds": "5.0"
+    },
+    {
+      "id": "GS-PL-20261120-2300-020",
+      "n": 1,
+      "correct": 1,
+      "seconds": "9.0"
+    },
+    {
+      "id": "SPORT-0001",
+      "n": 1,
+      "correct": 1,
+      "seconds": "5.0"
+    },
+    {
+      "id": "SPORT-0003",
+      "n": 1,
+      "correct": 1,
+      "seconds": "5.0"
+    },
+    {
+      "id": "SPORT-0004",
+      "n": 1,
+      "correct": 1,
+      "seconds": "7.0"
+    },
+    {
+      "id": "SPORT-0005",
+      "n": 1,
+      "correct": 1,
+      "seconds": "4.0"
+    },
+    {
+      "id": "SPORT-0006",
+      "n": 1,
+      "correct": 1,
+      "seconds": "3.0"
+    },
+    {
+      "id": "SPORT-0009",
+      "n": 1,
+      "correct": 1,
+      "seconds": "3.0"
+    },
+    {
+      "id": "SPORT-0010",
+      "n": 1,
+      "correct": 1,
+      "seconds": "10.0"
+    },
+    {
+      "id": "SPORT-0013",
+      "n": 1,
+      "correct": 1,
+      "seconds": "5.0"
+    },
+    {
+      "id": "SPORT-0017",
+      "n": 1,
+      "correct": 1,
+      "seconds": "2.0"
+    },
+    {
+      "id": "SPORT-0022",
+      "n": 1,
+      "correct": 1,
+      "seconds": "4.0"
+    },
+    {
+      "id": "SPORT-0025",
+      "n": 1,
+      "correct": 1,
+      "seconds": "5.0"
+    },
+    {
+      "id": "SPORT-0026",
+      "n": 1,
+      "correct": 1,
+      "seconds": "5.0"
+    },
+    {
+      "id": "SPORT-0027",
+      "n": 1,
+      "correct": 1,
+      "seconds": "2.0"
+    },
+    {
+      "id": "SPORT-0031",
+      "n": 1,
+      "correct": 1,
+      "seconds": "5.0"
+    },
+    {
+      "id": "SPORT-0033",
+      "n": 1,
+      "correct": 1,
+      "seconds": "3.0"
+    },
+    {
+      "id": "SPORT-0036",
+      "n": 1,
+      "correct": 1,
+      "seconds": "4.0"
+    },
+    {
+      "id": "SPORT-0085",
+      "n": 1,
+      "correct": 1,
+      "seconds": "8.0"
+    },
+    {
+      "id": "SPORT-0089",
+      "n": 1,
+      "correct": 0,
+      "seconds": "7.0"
+    },
+    {
+      "id": "SPORT-0090",
+      "n": 1,
+      "correct": 1,
+      "seconds": "11.0"
+    },
+    {
+      "id": "SPORT-0095",
+      "n": 1,
+      "correct": 1,
+      "seconds": "6.0"
+    },
+    {
+      "id": "SPORT-0099",
+      "n": 1,
+      "correct": 1,
+      "seconds": "8.0"
+    },
+    {
+      "id": "SPORT-0100",
+      "n": 1,
+      "correct": 0,
+      "seconds": "13.0"
+    },
+    {
+      "id": "SPORT-0101",
+      "n": 1,
+      "correct": 1,
+      "seconds": "4.0"
+    },
+    {
+      "id": "SPORT-0102",
+      "n": 1,
+      "correct": 1,
+      "seconds": "3.0"
+    },
+    {
+      "id": "SPORT-0116",
+      "n": 1,
+      "correct": 1,
+      "seconds": "3.0"
+    },
+    {
+      "id": "SPORT-0176",
+      "n": 1,
+      "correct": 1,
+      "seconds": "4.0"
+    },
+    {
+      "id": "SPORT-0193",
+      "n": 1,
+      "correct": 1,
+      "seconds": "5.0"
+    },
+    {
+      "id": "SPORT-0221",
+      "n": 1,
+      "correct": 0,
+      "seconds": "4.0"
+    },
+    {
+      "id": "SPORT-0270",
+      "n": 1,
+      "correct": 1,
+      "seconds": "6.0"
+    },
+    {
+      "id": "SPORT-0322",
+      "n": 1,
+      "correct": 1,
+      "seconds": "3.0"
+    },
+    {
+      "id": "SPORT-0328",
+      "n": 1,
+      "correct": 1,
+      "seconds": "8.0"
+    },
+    {
+      "id": "SPORT-0339",
+      "n": 1,
+      "correct": 1,
+      "seconds": "3.0"
+    },
+    {
+      "id": "SPORT-0361",
+      "n": 1,
+      "correct": 0,
+      "seconds": "9.0"
+    },
+    {
+      "id": "SPORT-0393",
+      "n": 1,
+      "correct": 1,
+      "seconds": "2.0"
+    },
+    {
+      "id": "SPORT-0394",
+      "n": 1,
+      "correct": 1,
+      "seconds": "2.0"
+    },
+    {
+      "id": "SPORT-0400",
+      "n": 1,
+      "correct": 1,
+      "seconds": "5.0"
+    },
+    {
+      "id": "SPORT-0430",
+      "n": 1,
+      "correct": 1,
+      "seconds": "5.0"
+    },
+    {
+      "id": "SPORT-0441",
+      "n": 1,
+      "correct": 0,
+      "seconds": "9.0"
+    },
+    {
+      "id": "SPORT-0487",
+      "n": 1,
+      "correct": 1,
+      "seconds": "3.0"
+    },
+    {
+      "id": "SPORT-0488",
+      "n": 1,
+      "correct": 0,
+      "seconds": "5.0"
+    },
+    {
+      "id": "SPORT-0490",
+      "n": 1,
+      "correct": 1,
+      "seconds": "3.0"
+    },
+    {
+      "id": "SPORT-0491",
+      "n": 1,
+      "correct": 1,
+      "seconds": "2.0"
+    },
+    {
+      "id": "SPORT-0512",
+      "n": 1,
+      "correct": 0,
+      "seconds": "10.0"
+    },
+    {
+      "id": "SPORT-0519",
+      "n": 1,
+      "correct": 1,
+      "seconds": "4.0"
+    },
+    {
+      "id": "SPORT-0520",
+      "n": 1,
+      "correct": 1,
+      "seconds": "4.0"
+    },
+    {
+      "id": "SPORT-0529",
+      "n": 1,
+      "correct": 0,
+      "seconds": "7.0"
+    },
+    {
+      "id": "SPORT-0557",
+      "n": 1,
+      "correct": 1,
+      "seconds": "6.0"
+    },
+    {
+      "id": "SPORT-0582",
+      "n": 1,
+      "correct": 0,
+      "seconds": "11.0"
+    },
+    {
+      "id": "SPORT-0583",
+      "n": 1,
+      "correct": 0,
+      "seconds": "5.0"
+    },
+    {
+      "id": "SPORT-0619",
+      "n": 1,
+      "correct": 1,
+      "seconds": "2.0"
+    },
+    {
+      "id": "SPORT-0620",
+      "n": 1,
+      "correct": 1,
+      "seconds": "8.0"
+    },
+    {
+      "id": "SPORT-0621",
+      "n": 1,
+      "correct": 1,
+      "seconds": "5.0"
+    },
+    {
+      "id": "SPORT-0655",
+      "n": 1,
+      "correct": 1,
+      "seconds": "7.0"
+    },
+    {
+      "id": "SPORT-0656",
+      "n": 1,
+      "correct": 1,
+      "seconds": "9.0"
+    },
+    {
+      "id": "SPORT-0657",
+      "n": 1,
+      "correct": 1,
+      "seconds": "6.0"
+    },
+    {
+      "id": "SPORT-0682",
+      "n": 1,
+      "correct": 1,
+      "seconds": "10.0"
+    },
+    {
+      "id": "SPORT-0683",
+      "n": 1,
+      "correct": 1,
+      "seconds": "2.0"
+    },
+    {
+      "id": "SPORT-0684",
+      "n": 1,
+      "correct": 1,
+      "seconds": "3.0"
+    },
+    {
+      "id": "SPORT-0703",
+      "n": 1,
+      "correct": 1,
+      "seconds": "5.0"
+    },
+    {
+      "id": "SPORT-0704",
+      "n": 1,
+      "correct": 1,
+      "seconds": "5.0"
+    },
+    {
+      "id": "SPORT-0715",
+      "n": 1,
+      "correct": 1,
+      "seconds": "2.0"
+    },
+    {
+      "id": "SPORT-0733",
+      "n": 1,
+      "correct": 1,
+      "seconds": "5.0"
+    },
+    {
+      "id": "SPORT-0783",
+      "n": 1,
+      "correct": 0,
+      "seconds": "8.0"
+    },
+    {
+      "id": "SPORT-0784",
+      "n": 1,
+      "correct": 1,
+      "seconds": "6.0"
+    },
+    {
+      "id": "SPORT-0785",
+      "n": 1,
+      "correct": 1,
+      "seconds": "4.0"
+    },
+    {
+      "id": "SPORT-0800",
+      "n": 1,
+      "correct": 1,
+      "seconds": "7.0"
+    },
+    {
+      "id": "SPORT-0812",
+      "n": 1,
+      "correct": 1,
+      "seconds": "6.0"
+    },
+    {
+      "id": "SPORT-0828",
+      "n": 1,
+      "correct": 1,
+      "seconds": "2.0"
+    },
+    {
+      "id": "SPORT-0838",
+      "n": 1,
+      "correct": 1,
+      "seconds": "3.0"
+    },
+    {
+      "id": "SPORT-0842",
+      "n": 1,
+      "correct": 1,
+      "seconds": "5.0"
+    },
+    {
+      "id": "SPORT-0843",
+      "n": 1,
+      "correct": 1,
+      "seconds": "2.0"
+    },
+    {
+      "id": "SPORT-10001",
+      "n": 1,
+      "correct": 1,
+      "seconds": "4.0"
+    },
+    {
+      "id": "SPORT-10003",
+      "n": 1,
+      "correct": 1,
+      "seconds": "3.0"
+    },
+    {
+      "id": "SPORT-10107",
+      "n": 1,
+      "correct": 1,
+      "seconds": "4.0"
+    },
+    {
+      "id": "SPORT-EK-20261123-R10-001",
+      "n": 1,
+      "correct": 1,
+      "seconds": "5.0"
+    },
+    {
+      "id": "SPORT-EK-20261123-R10-013",
+      "n": 1,
+      "correct": 1,
+      "seconds": "4.0"
+    },
+    {
+      "id": "SPORT-EK-20261123-R11-002",
+      "n": 1,
+      "correct": 0,
+      "seconds": "5.0"
+    },
+    {
+      "id": "SPORT-EK-20261123-R13-009",
+      "n": 1,
+      "correct": 0,
+      "seconds": "4.0"
+    },
+    {
+      "id": "SPORT-EK-20261123-R9-004",
+      "n": 1,
+      "correct": 1,
+      "seconds": "6.0"
+    },
+    {
+      "id": "SPORT-EK-20261123-R9-007",
+      "n": 1,
+      "correct": 0,
+      "seconds": "11.0"
+    },
+    {
+      "id": "SPORT-EK-20261123-R9-011",
+      "n": 1,
+      "correct": 0,
+      "seconds": "5.0"
+    },
+    {
+      "id": "SPORT-EK-20261124-R15-002",
+      "n": 1,
+      "correct": 0,
+      "seconds": "6.0"
+    },
+    {
+      "id": "SPORT-EK-20261124-R15-003",
+      "n": 1,
+      "correct": 0,
+      "seconds": "6.0"
+    },
+    {
+      "id": "SPORT-EK-20261124-R15-013",
+      "n": 1,
+      "correct": 0,
+      "seconds": "15.0"
+    },
+    {
+      "id": "SPORT-EK-20261124-R15-021",
+      "n": 1,
+      "correct": 1,
+      "seconds": "3.0"
+    },
+    {
+      "id": "SPORT-EK-20261124-R15-022",
+      "n": 1,
+      "correct": 0,
+      "seconds": "7.0"
+    },
+    {
+      "id": "SPORT-EK-20261124-R16-005",
+      "n": 1,
+      "correct": 0,
+      "seconds": "9.0"
+    },
+    {
+      "id": "SPORT-EK-20261124-R16-008",
+      "n": 1,
+      "correct": 1,
+      "seconds": "6.0"
+    },
+    {
+      "id": "SPORT-EK-20261124-R16-018",
+      "n": 1,
+      "correct": 0,
+      "seconds": "9.0"
+    },
+    {
+      "id": "SPORT-EK-20261124-R17-002",
+      "n": 1,
+      "correct": 1,
+      "seconds": "7.0"
+    },
+    {
+      "id": "SPORT-EK-20261124-R17-005",
+      "n": 1,
+      "correct": 0,
+      "seconds": "7.0"
+    },
+    {
+      "id": "SPORT-EK-20261124-R18-001",
+      "n": 1,
+      "correct": 1,
+      "seconds": "5.0"
+    },
+    {
+      "id": "SPORT-EK-20261124-R18-002",
+      "n": 1,
+      "correct": 0,
+      "seconds": "10.0"
+    },
+    {
+      "id": "SPORT-EK-20261124-R18-004",
+      "n": 1,
+      "correct": 1,
+      "seconds": "3.0"
+    },
+    {
+      "id": "SPORT-EK-20261124-R18-005",
+      "n": 1,
+      "correct": 0,
+      "seconds": "5.0"
+    },
+    {
+      "id": "SPORT-EK-20261124-R18-007",
+      "n": 1,
+      "correct": 0,
+      "seconds": "10.0"
+    },
+    {
+      "id": "SPORT-EK-20261124-R18-009",
+      "n": 1,
+      "correct": 0,
+      "seconds": "9.0"
+    },
+    {
+      "id": "SPORT-EK-20261124-R18-019",
+      "n": 1,
+      "correct": 0,
+      "seconds": "11.0"
+    },
+    {
+      "id": "SPORT-EK26-20261123-001",
+      "n": 1,
+      "correct": 1,
+      "seconds": "4.0"
+    },
+    {
+      "id": "SPORT-EK26-20261123-002",
+      "n": 1,
+      "correct": 0,
+      "seconds": "6.0"
+    },
+    {
+      "id": "SPORT-EK26-20261123-006",
+      "n": 1,
+      "correct": 1,
+      "seconds": "3.0"
+    },
+    {
+      "id": "SPORT-EK26-20261123-007",
+      "n": 1,
+      "correct": 1,
+      "seconds": "5.0"
+    },
+    {
+      "id": "SPORT-EK26-20261123-010",
+      "n": 1,
+      "correct": 0,
+      "seconds": "3.0"
+    },
+    {
+      "id": "SPORT-EK26-20261123-024",
+      "n": 1,
+      "correct": 0,
+      "seconds": "3.0"
+    },
+    {
+      "id": "SPORT-GALA-20261123-007",
+      "n": 1,
+      "correct": 1,
+      "seconds": "5.0"
+    },
+    {
+      "id": "SPORT-GALA-20261123-011",
+      "n": 1,
+      "correct": 1,
+      "seconds": "6.0"
+    },
+    {
+      "id": "SPORT-GALA-20261123-014",
+      "n": 1,
+      "correct": 0,
+      "seconds": "4.0"
+    },
+    {
+      "id": "SPORT-N20261119-143",
+      "n": 1,
+      "correct": 1,
+      "seconds": "6.0"
+    },
+    {
+      "id": "SPORT-N20261119-168",
+      "n": 1,
+      "correct": 1,
+      "seconds": "5.0"
+    },
+    {
+      "id": "SPORT-N20261119-ATH-007",
+      "n": 1,
+      "correct": 0,
+      "seconds": "5.0"
+    },
+    {
+      "id": "SPORT-N20261119-ATH-013",
+      "n": 1,
+      "correct": 1,
+      "seconds": "9.0"
+    },
+    {
+      "id": "SPORT-N20261119-LUG-001",
+      "n": 1,
+      "correct": 1,
+      "seconds": "4.0"
+    },
+    {
+      "id": "SPORT-N20261119-SSK-004",
+      "n": 1,
+      "correct": 0,
+      "seconds": "4.0"
+    },
+    {
+      "id": "SPORT-N20261119-SSK-013",
+      "n": 1,
+      "correct": 0,
+      "seconds": "7.0"
+    },
+    {
+      "id": "SPORT-N20261120-A09-001",
+      "n": 1,
+      "correct": 1,
+      "seconds": "8.0"
+    },
+    {
+      "id": "SPORT-N20261120-A09-015",
+      "n": 1,
+      "correct": 1,
+      "seconds": "6.0"
+    },
+    {
+      "id": "SPORT-N20261120-A10-009",
+      "n": 1,
+      "correct": 0,
+      "seconds": "4.0"
+    },
+    {
+      "id": "SPORT-N20261120-A11-009",
+      "n": 1,
+      "correct": 1,
+      "seconds": "7.0"
+    },
+    {
+      "id": "SPORT-N20261120-A12-004",
+      "n": 1,
+      "correct": 0,
+      "seconds": "8.0"
+    },
+    {
+      "id": "SPORT-N20261120-FINALS-OPP-2024",
+      "n": 1,
+      "correct": 1,
+      "seconds": "10.0"
+    },
+    {
+      "id": "SPORT-N20261121-06-006",
+      "n": 1,
+      "correct": 0,
+      "seconds": "7.0"
+    },
+    {
+      "id": "SPORT-N20261121-13-001",
+      "n": 1,
+      "correct": 0,
+      "seconds": "7.0"
+    },
+    {
+      "id": "SPORT-N20261121-18-007",
+      "n": 1,
+      "correct": 0,
+      "seconds": "7.0"
+    },
+    {
+      "id": "SPORT-N20261123-05-002",
+      "n": 1,
+      "correct": 1,
+      "seconds": "5.0"
+    },
+    {
+      "id": "SPORT-N20261123-05-003",
+      "n": 1,
+      "correct": 0,
+      "seconds": "6.0"
+    },
+    {
+      "id": "SPORT-N20261123-05-005",
+      "n": 1,
+      "correct": 1,
+      "seconds": "3.0"
+    },
+    {
+      "id": "SPORT-N20261123-05-007",
+      "n": 1,
+      "correct": 1,
+      "seconds": "5.0"
+    },
+    {
+      "id": "SPORT-N20261123-05-008",
+      "n": 1,
+      "correct": 0,
+      "seconds": "6.0"
+    },
+    {
+      "id": "SPORT-N20261123-05-016",
+      "n": 1,
+      "correct": 0,
+      "seconds": "4.0"
+    },
+    {
+      "id": "SPORT-N20261123-11-007",
+      "n": 1,
+      "correct": 0,
+      "seconds": "4.0"
+    },
+    {
+      "id": "SPORT-N20261123-11-012",
+      "n": 1,
+      "correct": 1,
+      "seconds": "5.0"
+    },
+    {
+      "id": "SPORT-N20261123-12-002",
+      "n": 1,
+      "correct": 1,
+      "seconds": "19.0"
+    },
+    {
+      "id": "SPORT-N20261123-12-012",
+      "n": 1,
+      "correct": 1,
+      "seconds": "5.0"
+    },
+    {
+      "id": "SPORT-N20261123-13-007",
+      "n": 1,
+      "correct": 1,
+      "seconds": "4.0"
+    },
+    {
+      "id": "SPORT-N20261123-13-008",
+      "n": 1,
+      "correct": 1,
+      "seconds": "4.0"
+    },
+    {
+      "id": "SPORT-N20261123-14B-005",
+      "n": 1,
+      "correct": 1,
+      "seconds": "4.0"
+    },
+    {
+      "id": "SPORT-N20261123-14B-011",
+      "n": 1,
+      "correct": 0,
+      "seconds": "4.0"
+    },
+    {
+      "id": "SPORT-N20261123-702",
+      "n": 1,
+      "correct": 1,
+      "seconds": "4.0"
+    },
+    {
+      "id": "SPORT-N20261123-703",
+      "n": 1,
+      "correct": 1,
+      "seconds": "12.0"
+    },
+    {
+      "id": "SPORT-N20261123-709",
+      "n": 1,
+      "correct": 0,
+      "seconds": "5.0"
+    },
+    {
+      "id": "SPORT-N20261123-724",
+      "n": 1,
+      "correct": 1,
+      "seconds": "9.0"
+    },
+    {
+      "id": "SPORT-N20261123-733",
+      "n": 1,
+      "correct": 1,
+      "seconds": "10.0"
+    },
+    {
+      "id": "SPORT-N20261123-R12-002",
+      "n": 1,
+      "correct": 0,
+      "seconds": "10.0"
+    },
+    {
+      "id": "SPORT-N20261123-R12-007",
+      "n": 1,
+      "correct": 1,
+      "seconds": "4.0"
+    },
+    {
+      "id": "SPORT-N20261123B-001",
+      "n": 1,
+      "correct": 0,
+      "seconds": "8.0"
+    },
+    {
+      "id": "SPORT-N20261123B-012",
+      "n": 1,
+      "correct": 1,
+      "seconds": "4.0"
+    },
+    {
+      "id": "SPORT-N20261123B-013",
+      "n": 1,
+      "correct": 1,
+      "seconds": "24.0"
+    }
+  ],
+  "limitations": "Brak pełnej deduplikacji semantycznej; 5 pytań sprawdzonych zewnętrznie, 2 ocenione strukturalnie. Brak zmian statusów feedback. Statystyki małych prób nie przesądzają o trudności."
+}
